@@ -1,4 +1,14 @@
-# xmdltz
+# Hi, I'm Sanchez 👋
+
+Learning GitHub and AI tooling — mostly forks, experiments, and agent configs for now.
+
+- 📍 Sweden
+- 🔧 Into AI coding agents, note-taking apps, and automation
+- 🌱 Currently building small projects and learning the fork → clone → commit → push → PR flow
+
+---
+
+## About this repository
 
 This repository currently contains automation configuration for the project,
 including Crowdin synchronization workflows.
